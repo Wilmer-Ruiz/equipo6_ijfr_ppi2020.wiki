@@ -1,1 +1,0 @@
-[Espina de pescado]([diagrama espina de pescado.docx](https://github.com/Wilmer-Ruiz/equipo6_ijfr_ppi2020/files/4749044/diagrama.espina.de.pescado.docx))
