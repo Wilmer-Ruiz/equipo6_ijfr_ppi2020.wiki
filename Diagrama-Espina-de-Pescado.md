@@ -1,1 +1,3 @@
-![Diagrama-de-pescado](https://user-images.githubusercontent.com/66567463/84155945-8e400800-aa2e-11ea-9f90-fbfb673f4824.PNG)
+![diagrama espina de pescado (1)](https://user-images.githubusercontent.com/66569697/85798476-28789f00-b703-11ea-8bf3-06d5e51d4edc.jpg)
+
+
