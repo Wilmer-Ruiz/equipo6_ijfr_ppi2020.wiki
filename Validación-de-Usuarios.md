@@ -1,2 +1,1 @@
-# <h1> Validación de Usuarios </h1>
-![Validación de usuario](https://user-images.githubusercontent.com/66534029/85061404-5f334000-b16c-11ea-9466-82f9b750fc8e.jpeg)
+![Presentación1](https://user-images.githubusercontent.com/66569697/86406904-954ae680-bc79-11ea-81c0-bba8fced1075.jpg)
