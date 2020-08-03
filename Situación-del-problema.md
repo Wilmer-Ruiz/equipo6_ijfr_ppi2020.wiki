@@ -1,2 +1,1 @@
-# <h1>Declarar la situación del problema </h1>
-![declaración de la situacion](https://user-images.githubusercontent.com/66534029/85078134-58ff8c80-b189-11ea-8f24-ab3681b13d76.png)
+![Imagen1](https://user-images.githubusercontent.com/66569697/89147633-d22a2780-d51c-11ea-888f-90388a3b1be1.png)
