@@ -1,0 +1,1 @@
+# Validación de Usuario cuadrante 2
