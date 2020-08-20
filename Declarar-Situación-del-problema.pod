@@ -1,4 +1,0 @@
-=head3 Declaración de la situación del problema
-
-En la institución inem José Félix de restrepo los estudiantes se han desinteresado por ir a buscar libros y prestar libros de nuestra biblioteca.  La falta de una herramienta que les facilite la búsqueda de libros para que sea más rápida y fácil la búsqueda, Se tiene la necesidad de implementar dicha herramienta web que ayuda a los estudiantes a buscar el libro requerido 
-
