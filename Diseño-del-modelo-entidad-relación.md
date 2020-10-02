@@ -1,2 +1,2 @@
 # Diseño del modelo entidad-relación
-![Take Library DB](https://user-images.githubusercontent.com/66534029/93729254-48482380-fb89-11ea-9980-00f0f6ec6235.png)
+![Entidad-relación](https://user-images.githubusercontent.com/66534029/94876292-ddb2a580-041c-11eb-9adf-079d64ea51ec.png)
