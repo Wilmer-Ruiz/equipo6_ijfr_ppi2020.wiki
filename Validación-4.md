@@ -1,1 +1,1 @@
-![validacion 4](Validación 4.jpeg)
+![Validacion 4](https://user-images.githubusercontent.com/66569697/98301684-295eee80-1f89-11eb-9048-5577ae0b11db.jpeg)
