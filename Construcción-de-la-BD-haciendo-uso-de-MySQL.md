@@ -1,0 +1,1 @@
+# Construcción de la BD haciendo uso de MySQL
