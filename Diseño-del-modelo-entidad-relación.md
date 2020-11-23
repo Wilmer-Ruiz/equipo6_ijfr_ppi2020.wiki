@@ -1,2 +1,2 @@
 # Diseño del modelo entidad-relación
-![IMG-20201112-WA0020](https://user-images.githubusercontent.com/66567463/98985634-cd98e600-24f1-11eb-86d1-5557b4fec664.jpg)
+![MER23](https://user-images.githubusercontent.com/66534029/99921612-7ec12c80-2cf9-11eb-9ede-a47c1039f7ef.png)
